@@ -29,7 +29,7 @@ while True:
         break
 
 
-#LOGIC AND UNDERSTANDABLE
+#LOGICAL AND UNDERSTANDABLE
 
 # if (user==0 and comp==0):
 #     print("MATCH DRAW!")
